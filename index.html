@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Film Freshness Monitor</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#6a1b9a" />
+</head>
+<body>
+  <h1>Smart Film Freshness Monitor</h1>
+  <p>Detect food freshness using anthocyanin & curcumin indicators.</p>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js")
+        .then(() => console.log("Service Worker registered!"))
+        .catch((err) => console.log("SW registration failed:", err));
+    }
+  </script>
+</body>
+</html>
